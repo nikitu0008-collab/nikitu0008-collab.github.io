@@ -1,6 +1,6 @@
 /* ============================================================
-   NikiZip — personal site
-   i18n (RU/EN) + UI interactions
+    NikiZip — personal site
+    i18n (RU/EN) + UI interactions
    ============================================================ */
 
 const I18N = {
@@ -48,6 +48,8 @@ const I18N = {
 
     "projects.title": "Проекты",
     "projects.view": "Открыть →",
+    "projects.promptforge":
+      "Генератор структурированных промптов для ИИ: из описания задачи собирает роль, контекст, требования, формат ответа и критерии готовности в один готовый промпт для ChatGPT, Claude, Copilot и Cursor.",
     "projects.studentsapi":
       "REST API на FastAPI и SQLite: фильтры по специальности и курсу, агрегаты, валидация на Pydantic, 10 pytest-тестов, Docker.",
     "projects.messenger":
@@ -123,6 +125,9 @@ const I18N = {
 
     "projects.title": "Projects",
     "projects.view": "Open →",
+    
+    "projects.promptforge":
+      "A generator of structured AI prompts: turns a task description into a ready-made spec — role, context, requirements, response format and definition of done — for ChatGPT, Claude, Copilot and Cursor.",
     "projects.studentsapi":
       "REST API with FastAPI and SQLite: filters by major and year, aggregates, Pydantic validation, 10 pytest tests, Docker.",
     "projects.messenger":
